@@ -3,7 +3,7 @@
 An interactive business-intelligence dashboard that explores student demographics, academic performance,
 degrees, specializations, universities, countries and courses.
 
-**Live dashboard:** PASTE-YOUR-STREAMLIT-LINK-HERE
+**Live dashboard:** (https://student-intelligence.streamlit.app/)
 
 ## What it shows
 
