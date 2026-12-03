@@ -1,0 +1,2 @@
+Put these 8 files in this folder (they come from the Colab export cell):
+kpi.csv, perf.csv, degree.csv, spec.csv, uni.csv, country.csv, course.csv, meta.csv
